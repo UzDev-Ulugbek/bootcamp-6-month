@@ -26,12 +26,12 @@
 // let x = 1 + (a *= 2);
 // console.log(x);
 
-// console.log(Boolean(0));
-// console.log(Boolean("0"));
-// console.log(Boolean(""));
-// console.log(Boolean("false"));
-// console.log(Boolean(null));
-// console.log(Boolean(undefined));
+console.log(Boolean(0));
+console.log(Boolean("0"));
+console.log(Boolean(""));
+console.log(Boolean("false"));
+console.log(Boolean(null));
+console.log(Boolean(undefined));
 // let a = 10;
 // console.log(--a);
 // console.log(a--);
@@ -90,14 +90,14 @@
 // console.log(String(true) + " JavaScript");
 // console.log(String(25) + String(25));
 // console.log(String(null) + " value");
-let message;
-let login;
-if (login == "Employee") {
-  message == "Hello";
-} else if (login == "Director") {
-  message == "Greetings";
-} else if (login == "") {
-  message == "No login";
-} else {
-  message == "";
-}
+// let message;
+// let login;
+// if (login == "Employee") {
+//   message == "Hello";
+// } else if (login == "Director") {
+//   message == "Greetings";
+// } else if (login == "") {
+//   message == "No login";
+// } else {
+//   message == "";
+// }
